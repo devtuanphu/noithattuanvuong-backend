@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_project_types",
+  "info": {
+    "displayName": "Project Type",
+    "icon": "folder",
+    "description": "Loại dự án cho form CTA Banner"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

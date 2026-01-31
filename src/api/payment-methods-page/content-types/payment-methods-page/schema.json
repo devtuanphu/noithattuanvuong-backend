@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "payment_methods_pages",
+  "info": {
+    "singularName": "payment-methods-page",
+    "pluralName": "payment-methods-pages",
+    "displayName": "Trang Hình Thức Thanh Toán",
+    "description": "Nội dung trang hình thức thanh toán"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "content": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

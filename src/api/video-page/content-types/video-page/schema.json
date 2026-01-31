@@ -1,0 +1,43 @@
+{
+  "kind": "singleType",
+  "collectionName": "video_pages",
+  "info": {
+    "singularName": "video-page",
+    "pluralName": "video-pages",
+    "displayName": "Trang Video",
+    "description": "Nội dung trang danh sách video"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTagline": {
+      "type": "string"
+    },
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "gridTitle": {
+      "type": "string"
+    },
+    "youtubeChannelUrl": {
+      "type": "string"
+    },
+    "youtubeCTATitle": {
+      "type": "string"
+    },
+    "youtubeCTADescription": {
+      "type": "text"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_homepage_construction_services_sections",
+  "info": {
+    "displayName": "Construction Services Section",
+    "icon": "hammer",
+    "description": "Section Dịch vụ thi công"
+  },
+  "options": {},
+  "attributes": {
+    "tagline": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "services": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::construction-service.construction-service"
+    }
+  }
+}

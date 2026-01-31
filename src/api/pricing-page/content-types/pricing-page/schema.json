@@ -1,0 +1,73 @@
+{
+  "kind": "singleType",
+  "collectionName": "pricing_pages",
+  "info": {
+    "singularName": "pricing-page",
+    "pluralName": "pricing-pages",
+    "displayName": "Trang Bảng Giá",
+    "description": "Nội dung trang bảng giá"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTagline": {
+      "type": "string"
+    },
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "designPackagesTagline": {
+      "type": "string"
+    },
+    "designPackagesTitle": {
+      "type": "string"
+    },
+    "designPackages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.design-package"
+    },
+    "constructionPackagesTagline": {
+      "type": "string"
+    },
+    "constructionPackagesTitle": {
+      "type": "string"
+    },
+    "constructionPackages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.construction-pricing"
+    },
+    "includesTitle": {
+      "type": "string"
+    },
+    "includeItems": {
+      "type": "json"
+    },
+    "faqsTitle": {
+      "type": "string"
+    },
+    "faqs": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.faq-item"
+    },
+    "ctaTitle": {
+      "type": "string"
+    },
+    "ctaDescription": {
+      "type": "text"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

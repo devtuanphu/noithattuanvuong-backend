@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_process_steps",
+  "info": {
+    "displayName": "Bước Quy Trình",
+    "icon": "bulletList",
+    "description": "Bước trong quy trình làm việc"
+  },
+  "options": {},
+  "attributes": {
+    "step": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

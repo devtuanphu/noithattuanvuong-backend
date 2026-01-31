@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_media_logos",
+  "info": {
+    "displayName": "Media Logo",
+    "description": "Báo chí truyền thông"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "url": {
+      "type": "string"
+    }
+  }
+}

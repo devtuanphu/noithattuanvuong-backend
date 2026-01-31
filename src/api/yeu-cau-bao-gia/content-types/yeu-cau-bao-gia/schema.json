@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "yeu_cau_bao_gias",
+  "info": {
+    "singularName": "yeu-cau-bao-gia",
+    "pluralName": "yeu-cau-bao-gias",
+    "displayName": "Yêu Cầu Báo Giá",
+    "description": "Yêu cầu báo giá từ khách hàng"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hoTen": {
+      "type": "string",
+      "required": true
+    },
+    "soDienThoai": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email"
+    },
+    "loaiDuAn": {
+      "type": "string"
+    },
+    "loiNhan": {
+      "type": "text"
+    },
+    "nguonYeuCau": {
+      "type": "string",
+      "default": "homepage-cta"
+    }
+  }
+}

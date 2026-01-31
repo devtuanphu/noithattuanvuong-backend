@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_shared_design_packages",
+  "info": {
+    "displayName": "Gói Thiết Kế",
+    "icon": "priceTag",
+    "description": "Gói dịch vụ thiết kế"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "string",
+      "required": true
+    },
+    "unit": {
+      "type": "string",
+      "required": true
+    },
+    "icon": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "features": {
+      "type": "json"
+    },
+    "notIncluded": {
+      "type": "json"
+    },
+    "popular": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

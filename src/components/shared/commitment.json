@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_commitments",
+  "info": {
+    "displayName": "Commitment",
+    "description": "Cam kết của công ty"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

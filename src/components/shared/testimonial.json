@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_testimonials",
+  "info": {
+    "displayName": "Đánh Giá Khách Hàng",
+    "icon": "star",
+    "description": "Nhận xét từ khách hàng"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "location": {
+      "type": "string"
+    },
+    "content": {
+      "type": "text",
+      "required": true
+    },
+    "rating": {
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "max": 5
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_showroom_features",
+  "info": {
+    "displayName": "Khu Vực Showroom",
+    "icon": "store",
+    "description": "Khu vực trưng bày showroom"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

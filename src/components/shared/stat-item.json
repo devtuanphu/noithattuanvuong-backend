@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_stat_items",
+  "info": {
+    "displayName": "Thống Kê",
+    "icon": "chartLine",
+    "description": "Số liệu thống kê"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "icon": {
+      "type": "string"
+    }
+  }
+}

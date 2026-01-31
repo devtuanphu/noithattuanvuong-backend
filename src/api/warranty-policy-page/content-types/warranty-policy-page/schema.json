@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "warranty_policy_pages",
+  "info": {
+    "singularName": "warranty-policy-page",
+    "pluralName": "warranty-policy-pages",
+    "displayName": "Trang Chính Sách Bảo Hành",
+    "description": "Nội dung trang chính sách bảo hành"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "content": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

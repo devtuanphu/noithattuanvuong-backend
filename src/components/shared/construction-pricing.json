@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_shared_construction_pricings",
+  "info": {
+    "displayName": "Báo Giá Thi Công",
+    "icon": "priceTag",
+    "description": "Bảng giá thi công theo loại công trình"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "string",
+      "required": true
+    },
+    "basic": {
+      "type": "string",
+      "required": true
+    },
+    "premium": {
+      "type": "string",
+      "required": true
+    },
+    "luxury": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

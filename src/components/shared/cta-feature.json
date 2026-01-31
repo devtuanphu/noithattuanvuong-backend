@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_cta_features",
+  "info": {
+    "displayName": "CTA Feature",
+    "icon": "check",
+    "description": "Feature item cho CTA Banner"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

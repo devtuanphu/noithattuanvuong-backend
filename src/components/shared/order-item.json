@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_shared_order_items",
+  "info": {
+    "displayName": "OrderItem",
+    "icon": "shoppingCart",
+    "description": "Order item details"
+  },
+  "options": {},
+  "attributes": {
+    "productId": {
+      "type": "string",
+      "required": true
+    },
+    "productName": {
+      "type": "string",
+      "required": true
+    },
+    "productImage": {
+      "type": "string"
+    },
+    "price": {
+      "type": "biginteger",
+      "required": true
+    },
+    "quantity": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    }
+  }
+}

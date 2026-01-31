@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_homepage_design_services_sections",
+  "info": {
+    "displayName": "Design Services Section",
+    "icon": "paint-brush",
+    "description": "Section Dịch vụ thiết kế"
+  },
+  "options": {},
+  "attributes": {
+    "tagline": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "services": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::design-service.design-service"
+    }
+  }
+}

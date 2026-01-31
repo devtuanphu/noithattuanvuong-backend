@@ -1,0 +1,68 @@
+{
+  "kind": "singleType",
+  "collectionName": "construction_pages",
+  "info": {
+    "singularName": "construction-page",
+    "pluralName": "construction-pages",
+    "displayName": "Trang Thi Công",
+    "description": "Nội dung trang dịch vụ thi công"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTagline": {
+      "type": "string"
+    },
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "advantages": {
+      "type": "component",
+      "component": "shared.advantage",
+      "repeatable": true
+    },
+    "servicesTagline": {
+      "type": "string"
+    },
+    "servicesTitle": {
+      "type": "string"
+    },
+    "processTagline": {
+      "type": "string"
+    },
+    "processTitle": {
+      "type": "string"
+    },
+    "process": {
+      "type": "component",
+      "component": "shared.process-step",
+      "repeatable": true
+    },
+    "featuresTagline": {
+      "type": "string"
+    },
+    "featuresTitle": {
+      "type": "string"
+    },
+    "features": {
+      "type": "json"
+    },
+    "ctaTitle": {
+      "type": "string"
+    },
+    "ctaDescription": {
+      "type": "text"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "Trang Chủ",
+    "description": "Nội dung trang chủ - mỗi section tương ứng 1 component"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    },
+    "heroSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.hero-section"
+    },
+    "companyIntroSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.company-intro-section"
+    },
+    "featuredProjectsSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.featured-projects-section"
+    },
+    "designServicesSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.design-services-section"
+    },
+    "constructionServicesSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.construction-services-section"
+    },
+    "ctaBannerSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.cta-banner-section"
+    },
+    "achievementsSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.achievements-section"
+    },
+    "mediaSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.media-section"
+    },
+    "blogSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.blog-section"
+    }
+  }
+}

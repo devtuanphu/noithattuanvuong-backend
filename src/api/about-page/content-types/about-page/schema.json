@@ -1,0 +1,106 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_pages",
+  "info": {
+    "singularName": "about-page",
+    "pluralName": "about-pages",
+    "displayName": "Trang Giới Thiệu",
+    "description": "Nội dung trang giới thiệu"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTagline": {
+      "type": "string"
+    },
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "stats": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.stat-item"
+    },
+    "storyTagline": {
+      "type": "string"
+    },
+    "storyTitle": {
+      "type": "string"
+    },
+    "storyContent": {
+      "type": "richtext"
+    },
+    "storyImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "storyBadgeNumber": {
+      "type": "string"
+    },
+    "storyBadgeLabel": {
+      "type": "string"
+    },
+    "valuesTagline": {
+      "type": "string"
+    },
+    "valuesTitle": {
+      "type": "string"
+    },
+    "values": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.value-item"
+    },
+    "milestonesTagline": {
+      "type": "string"
+    },
+    "milestonesTitle": {
+      "type": "string"
+    },
+    "milestones": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.milestone"
+    },
+    "whyChooseTagline": {
+      "type": "string"
+    },
+    "whyChooseTitle": {
+      "type": "string"
+    },
+    "whyChooseItems": {
+      "type": "json"
+    },
+    "ctaTitle": {
+      "type": "string"
+    },
+    "ctaDescription": {
+      "type": "text"
+    },
+    "ctaButton1Text": {
+      "type": "string"
+    },
+    "ctaButton1Link": {
+      "type": "string"
+    },
+    "ctaButton2Text": {
+      "type": "string"
+    },
+    "ctaButton2Link": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

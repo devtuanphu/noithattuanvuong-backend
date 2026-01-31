@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_milestones",
+  "info": {
+    "displayName": "Cột Mốc",
+    "icon": "calendar",
+    "description": "Cột mốc phát triển"
+  },
+  "options": {},
+  "attributes": {
+    "year": {
+      "type": "string",
+      "required": true
+    },
+    "event": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

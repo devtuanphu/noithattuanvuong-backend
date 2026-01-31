@@ -1,0 +1,100 @@
+{
+  "kind": "singleType",
+  "collectionName": "showroom_pages",
+  "info": {
+    "singularName": "showroom-page",
+    "pluralName": "showroom-pages",
+    "displayName": "Trang Showroom",
+    "description": "Nội dung trang showroom"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTagline": {
+      "type": "string"
+    },
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "highlights": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.stat-item"
+    },
+    "featuresTagline": {
+      "type": "string"
+    },
+    "featuresTitle": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.showroom-feature"
+    },
+    "galleryTagline": {
+      "type": "string"
+    },
+    "galleryTitle": {
+      "type": "string"
+    },
+    "gallery": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "infoTagline": {
+      "type": "string"
+    },
+    "infoTitle": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "openingHours": {
+      "type": "string"
+    },
+    "openingNote": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "parkingInfo": {
+      "type": "string"
+    },
+    "mapEmbed": {
+      "type": "text"
+    },
+    "testimonialsTagline": {
+      "type": "string"
+    },
+    "testimonialsTitle": {
+      "type": "string"
+    },
+    "testimonials": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.testimonial"
+    },
+    "ctaTitle": {
+      "type": "string"
+    },
+    "ctaDescription": {
+      "type": "text"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

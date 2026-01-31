@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_contact_info_items",
+  "info": {
+    "displayName": "Thông Tin Liên Hệ",
+    "icon": "phone",
+    "description": "Thông tin liên hệ"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}

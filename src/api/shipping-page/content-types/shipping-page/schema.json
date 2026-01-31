@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "shipping_pages",
+  "info": {
+    "singularName": "shipping-page",
+    "pluralName": "shipping-pages",
+    "displayName": "Trang Vận Chuyển - Giao Nhận",
+    "description": "Nội dung trang vận chuyển và giao nhận"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "content": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

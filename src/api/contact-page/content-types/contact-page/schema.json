@@ -1,0 +1,62 @@
+{
+  "kind": "singleType",
+  "collectionName": "contact_pages",
+  "info": {
+    "singularName": "contact-page",
+    "pluralName": "contact-pages",
+    "displayName": "Trang Liên Hệ",
+    "description": "Nội dung trang liên hệ"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTagline": {
+      "type": "string"
+    },
+    "heroTitle": {
+      "type": "string",
+      "required": true
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "contactInfo": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.contact-info-item"
+    },
+    "formTagline": {
+      "type": "string"
+    },
+    "formTitle": {
+      "type": "string"
+    },
+    "formDescription": {
+      "type": "text"
+    },
+    "mapEmbed": {
+      "type": "text"
+    },
+    "showroomTitle": {
+      "type": "string"
+    },
+    "showroomAddress": {
+      "type": "string"
+    },
+    "socialLinksTitle": {
+      "type": "string"
+    },
+    "socialLinks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.social-link"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

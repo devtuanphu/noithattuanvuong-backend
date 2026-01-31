@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_value_items",
+  "info": {
+    "displayName": "Giá Trị Cốt Lõi",
+    "icon": "heart",
+    "description": "Giá trị cốt lõi của công ty"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

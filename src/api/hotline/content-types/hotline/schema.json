@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "hotlines",
+  "info": {
+    "singularName": "hotline",
+    "pluralName": "hotlines",
+    "displayName": "Hotline",
+    "description": "Số hotline liên hệ"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "phone1": {
+      "type": "string",
+      "required": true
+    },
+    "phone2": {
+      "type": "string"
+    },
+    "zalo1": {
+      "type": "string",
+      "required": true
+    },
+    "zalo2": {
+      "type": "string"
+    }
+  }
+}

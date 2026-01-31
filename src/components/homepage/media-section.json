@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_homepage_media_sections",
+  "info": {
+    "displayName": "Media Section",
+    "icon": "video",
+    "description": "Section Truyền thông"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "mediaLogosSubtitle": {
+      "type": "string"
+    },
+    "testimonials": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.testimonial"
+    },
+    "mediaLogos": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.media-logo"
+    },
+    "videoUrl": {
+      "type": "string"
+    }
+  }
+}

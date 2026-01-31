@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_homepage_featured_projects_sections",
+  "info": {
+    "displayName": "Featured Projects Section",
+    "icon": "folder",
+    "description": "Section Dự án nổi bật"
+  },
+  "options": {},
+  "attributes": {
+    "tagline": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "projects": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::project.project"
+    }
+  }
+}
